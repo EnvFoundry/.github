@@ -16,6 +16,8 @@ EnvFoundry develops the environments in which researchers and agents do this wor
 
 [Explore the environments](https://github.com/EnvFoundry/environments) · [Machine-readable catalogue](https://github.com/EnvFoundry/environments/blob/main/catalog.json) · [Contribute](https://github.com/EnvFoundry/environments/blob/main/CONTRIBUTING.md)
 
+[Build your research environment](https://github.com/EnvFoundry/environments/blob/main/AUTHORING.md): a development prompt, content structure and connection guidance for researchers and coding agents.
+
 Use Python, the command line, MCP, or an environment's documented service API. Agentic Research OS, coding agents, other research systems and human researchers can use the same environments. The directory records the interfaces and prerequisites available in each project.
 
 Contributions belong in the environment they improve. New domains are welcome: bring a working example, clear inputs and outputs, and instructions for running it.
@@ -26,4 +28,4 @@ Contributions belong in the environment they improve. New domains are welcome: b
 
 EnvFoundry 持续开发和维护仪器实验、科学计算、数据工程、任务学习与 AI 评测环境。各环境独立安装、独立发布，通过明确的接口供研究人员、Agent 和不同研究系统使用。
 
-[中文入口](https://github.com/EnvFoundry/environments/blob/main/README.zh-CN.md)
+[中文入口](https://github.com/EnvFoundry/environments/blob/main/README.zh-CN.md) · [创建研究环境：开发提示词与说明](https://github.com/EnvFoundry/environments/blob/main/AUTHORING.zh-CN.md)
